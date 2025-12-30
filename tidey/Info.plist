@@ -4,5 +4,11 @@
 <dict>
 	<key>LSApplicationCategoryType</key>
 	<string>public.app-category.utilities</string>
+	<key>NSDesktopFolderUsageDescription</key>
+	<string>Tidey needs access to your Desktop folder to monitor and help you organize temporary files.</string>
+	<key>NSDownloadsFolderUsageDescription</key>
+	<string>Tidey needs access to your Downloads folder to monitor and help you organize temporary files.</string>
+	<key>NSDocumentsFolderUsageDescription</key>
+	<string>Tidey needs access to your Documents folder to move kept files to the Kept folder.</string>
 </dict>
 </plist>
