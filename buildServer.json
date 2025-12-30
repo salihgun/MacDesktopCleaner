@@ -1,0 +1,19 @@
+{
+	"name": "xcode build server",
+	"version": "0.2",
+	"bspVersion": "2.0",
+	"languages": [
+		"c",
+		"cpp",
+		"objective-c",
+		"objective-cpp",
+		"swift"
+	],
+	"argv": [
+		"/opt/homebrew/bin/xcode-build-server"
+	],
+	"workspace": "/Users/salihgun/Developer/solo/tidey/tidey.xcodeproj/project.xcworkspace",
+	"build_root": "/Users/salihgun/Library/Developer/Xcode/DerivedData/tidey-fgbukpfsihtmfeheqynbdktbzgjz",
+	"scheme": "tidey",
+	"kind": "xcode"
+}
